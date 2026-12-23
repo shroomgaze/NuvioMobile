@@ -7,12 +7,4 @@
     <string name="autosync_status_no_fit">Mungkin tidak cocok</string>
     <string name="autosync_status_no_reference">Tidak ada subtitle tertanam</string>
     <string name="autosync_status_failed">Gagal</string>
-    <plurals name="details_season_count">
-        <item quantity="one">%1$d Musim</item>
-        <item quantity="other">%1$d Musim</item>
-    </plurals>
-    <plurals name="entity_browse_title_count">
-        <item quantity="one">%d judul</item>
-        <item quantity="other">%d judul</item>
-    </plurals>
 </resources>

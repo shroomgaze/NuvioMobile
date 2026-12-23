@@ -51,12 +51,4 @@
     <string name="library_list_friends">Teman</string>
     <string name="library_list_private_description">Hanya Anda yang dapat melihat daftar ini.</string>
     <string name="library_list_public_description">Siapa pun dapat melihat daftar ini.</string>
-    <plurals name="details_season_count">
-        <item quantity="one">%1$d Musim</item>
-        <item quantity="other">%1$d Musim</item>
-    </plurals>
-    <plurals name="entity_browse_title_count">
-        <item quantity="one">%d judul</item>
-        <item quantity="other">%d judul</item>
-    </plurals>
 </resources>

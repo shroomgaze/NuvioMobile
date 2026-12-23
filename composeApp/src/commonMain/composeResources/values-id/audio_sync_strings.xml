@@ -19,12 +19,4 @@
     <string name="licenses_attributions_audio_sync_title">Sinkronisasi subtitle audio</string>
     <string name="licenses_attributions_audio_sync_body">Deteksi ucapan menggunakan bobot Silero VAD v5 (MIT, Silero Team). Pengenalan ucapan opsional menggunakan sherpa-onnx (Apache-2.0, k2-fsa) dan model Zipformer GigaSpeech bahasa Inggris (Apache-2.0).</string>
     <string name="licenses_attributions_audio_sync_license">Pemberitahuan lengkap disertakan bersama aplikasi di licenses/audio_sync_NOTICE.md.</string>
-    <plurals name="details_season_count">
-        <item quantity="one">%1$d Musim</item>
-        <item quantity="other">%1$d Musim</item>
-    </plurals>
-    <plurals name="entity_browse_title_count">
-        <item quantity="one">%d judul</item>
-        <item quantity="other">%d judul</item>
-    </plurals>
 </resources>
