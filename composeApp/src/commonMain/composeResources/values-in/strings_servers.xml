@@ -114,12 +114,4 @@
     <string name="silo_error_temporary_password">Ganti kata sandi sementara Anda di aplikasi web Silo terlebih dahulu, lalu masuk lagi.</string>
     <string name="silo_error_password_off">Server ini menonaktifkan masuk dengan kata sandi. Gunakan kode sebagai gantinya.</string>
     <string name="silo_error_too_many_tries">Terlalu banyak percobaan. Tunggu sebentar dan coba lagi.</string>
-<plurals name="details_season_count">
-        <item quantity="one">%1$d Musim</item>
-        <item quantity="other">%1$d Musim</item>
-    </plurals>
-<plurals name="entity_browse_title_count">
-        <item quantity="one">%d judul</item>
-        <item quantity="other">%d judul</item>
-    </plurals>
 </resources>

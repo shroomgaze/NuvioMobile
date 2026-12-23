@@ -2616,8 +2616,8 @@
         <item quantity="other">Tayang perdana dalam %1$d hari</item>
     </plurals>
     <plurals name="entity_browse_title_count">
-        <item quantity="one">%d judul</item>
-        <item quantity="other">%d judul</item>
+        <item quantity="one">%1$d judul</item>
+        <item quantity="other">%1$d judul</item>
     </plurals>
     <plurals name="calendar_episode_count">
         <item quantity="one">%1$d episode</item>

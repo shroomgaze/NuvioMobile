@@ -14,12 +14,4 @@
     <string name="settings_tracking_ratings_off_description">Sembunyikan tombol beri rating.</string>
     <string name="settings_tracking_ratings_simkl_description">Beri rating film dan acara. Memberi rating pada judul yang belum ada di daftar Simkl akan menambahkannya.</string>
     <string name="settings_tracking_ratings_mdblist_description">Beri rating film, acara, dan episode.</string>
-<plurals name="details_season_count">
-        <item quantity="one">%1$d Musim</item>
-        <item quantity="other">%1$d Musim</item>
-    </plurals>
-<plurals name="entity_browse_title_count">
-        <item quantity="one">%d judul</item>
-        <item quantity="other">%d judul</item>
-    </plurals>
 </resources>
